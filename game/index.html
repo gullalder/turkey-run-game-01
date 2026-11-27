@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Turkey Run · The Great Ungobbling</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="app"><header><a class="brand" href="./">TR<span> / THE GREAT UNGOBBLING</span></a><span class="edition">AN AUTUMN ESCAPE • EST. THIS MORNING</span><button id="pause" aria-label="Pause game">Ⅱ PAUSE</button></header>
+<div id="playfield"><canvas id="world" width="1280" height="640" aria-label="Turkey escape game"></canvas>
+<div id="hud" hidden><div><small>POCKET CORN</small><strong id="score">00000</strong></div><div><small id="stage">01 / BARNYARD DAWN</small><div class="track"><i id="progress"></i></div><span id="distance">0 / 1500 m</span></div><div><small>STILL NOT DINNER</small><strong id="hearts">♥ ♥ ♥</strong></div><div><small>HARVEST STREAK</small><strong id="combo">×1</strong><span id="shield">NO SHIELD</span></div></div>
+<div id="overlay"><section id="panel"></section></div><div id="toast"></div>
+</div><footer><span><b>SPACE / ↑ / W</b> jump twice <em>•</em> <b>↓ / S</b> duck <em>•</em> <b>P / ESC</b> pause</span><span>NO TURKEY LEFT BEHIND.</span></footer>
+<div id="touch"><button id="duck">HOLD TO DUCK ↓</button><button id="jump">JUMP / DOUBLE JUMP ↑</button></div></main><script type="module" src="runner.js"></script></body></html>
